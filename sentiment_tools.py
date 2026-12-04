@@ -85,7 +85,7 @@ _earnings_model: EarningsTopicModel | None = None
 # News database path (from auto_researcher project)
 NEWS_DB_PATH = os.getenv(
     "NEWS_DB_PATH",
-    r"C:\Users\Andrew\projects\auto_researcher\data\news.db",
+    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "auto_researcher", "data", "news.db"),
 )
 
 

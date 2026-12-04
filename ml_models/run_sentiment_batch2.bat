@@ -12,7 +12,7 @@ echo.
 echo Starting at: %date% %time%
 echo.
 
-cd /d C:\Users\Andrew\projects\agentic_ai_trader\ml_models
+cd /d "%~dp0"
 
 REM Activate conda environment if needed
 call conda activate base

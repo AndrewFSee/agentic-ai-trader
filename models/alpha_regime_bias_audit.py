@@ -22,8 +22,9 @@ from dataclasses import dataclass
 import warnings
 warnings.filterwarnings('ignore')
 
+import os
 import sys
-sys.path.insert(0, 'c:/Users/Andrew/projects/agentic_ai_trader/models')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from alpha_regime_detector import (
     FeatureConfig, BOCPDConfig, RegimeConfig,
